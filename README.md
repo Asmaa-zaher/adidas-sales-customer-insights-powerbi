@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:f2c811&height=160&section=header&text=Adidas+Sales+%26+Customer+Insights+Dashboard&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power+BI+Project&descAlignY=60&descSize=16" width="100%" alt="Adidas Sales & Customer Insights Dashboard" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi/design-preview/assets/banner.svg" width="100%" alt="adidas-sales-customer-insights-powerbi - animated banner" />
 
 <div align="center">
 
