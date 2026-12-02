@@ -27,8 +27,21 @@ A multi-page dashboard tracking **7M EGP in revenue** and **4M EGP in profit** a
 
 ## `▸ MATCH REPLAY`
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-> 🖼️ Dashboard images coming soon.
+<p align="center">
+  <img src="images/dashboard-1-home.jpg" alt="Adidas sales dashboard home page" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-2-sales-performance.jpg" alt="Adidas sales and profit performance" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-3-products-map.jpg" alt="Adidas product performance map" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-4-customer-insights.jpg" alt="Adidas customer insights" width="92%" />
+</p>
 
 <img src="https://raw.githubusercontent.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
